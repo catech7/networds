@@ -1,0 +1,106 @@
+[
+    {
+        "id": 1,
+        "term": "LAN",
+        "fullName": "Local Area Network",
+        "category": "jaringan",
+        "description": "Jaringan komputer yang mencakup wilayah geografis yang terbatas, seperti dalam satu gedung atau kampus.",
+        "explanation": "LAN menghubungkan komputer dan perangkat lain dalam area terbatas, memungkinkan berbagi sumber daya seperti printer dan koneksi internet. LAN biasanya menggunakan teknologi Ethernet atau Wi-Fi.",
+        "examples": [
+            "Jaringan komputer di sekolah atau kantor",
+            "Jaringan Wi-Fi di rumah"
+        ],
+        "relatedTerms": ["WAN", "MAN", "Ethernet"]
+    },
+    {
+        "id": 2,
+        "term": "Router",
+        "fullName": "",
+        "category": "jaringan",
+        "description": "Perangkat jaringan yang digunakan untuk meneruskan paket data antara jaringan komputer.",
+        "explanation": "Router berfungsi sebagai penghubung antara dua atau lebih jaringan untuk meneruskan data dari satu jaringan ke jaringan lainnya. Router menggunakan tabel routing untuk menentukan jalur terbaik untuk pengiriman data.",
+        "examples": [
+            "Router Wi-Fi rumah untuk membagikan koneksi internet",
+            "Router di ISP untuk mengarahkan lalu lintas internet"
+        ],
+        "relatedTerms": ["Switch", "Gateway", "IP Address"]
+    },
+    {
+        "id": 3,
+        "term": "IP Address",
+        "fullName": "Internet Protocol Address",
+        "category": "jaringan",
+        "description": "Alamat numerik yang diberikan kepada setiap perangkat yang terhubung ke jaringan komputer.",
+        "explanation": "IP Address berfungsi sebagai identifikasi untuk setiap perangkat dalam jaringan. Terdapat dua versi IP Address yang umum digunakan: IPv4 (contoh: 192.168.1.1) dan IPv6 (contoh: 2001:0db8:85a3:0000:0000:8a2e:0370:7334).",
+        "examples": [
+            "192.168.1.1 - Alamat IP default banyak router rumah",
+            "8.8.8.8 - DNS server publik Google"
+        ],
+        "relatedTerms": ["DNS", "Subnet Mask", "Gateway"]
+    },
+    {
+        "id": 4,
+        "term": "Firewall",
+        "fullName": "",
+        "category": "keamanan",
+        "description": "Sistem keamanan jaringan yang memantau dan mengontrol lalu lintas jaringan masuk dan keluar.",
+        "explanation": "Firewall bertindak sebagai penghalang antara jaringan internal yang terpercaya dan jaringan eksternal yang tidak terpercaya (seperti internet). Firewall dapat berupa perangkat keras, perangkat lunak, atau kombinasi keduanya.",
+        "examples": [
+            "Windows Firewall pada sistem operasi Windows",
+            "Firewall perangkat keras di jaringan perusahaan"
+        ],
+        "relatedTerms": ["Antivirus", "IDS", "IPS"]
+    },
+    {
+        "id": 5,
+        "term": "SSD",
+        "fullName": "Solid State Drive",
+        "category": "hardware",
+        "description": "Media penyimpanan data yang menggunakan memori flash untuk menyimpan data, berbeda dengan hard disk drive (HDD) yang menggunakan piringan magnetik.",
+        "explanation": "SSD tidak memiliki bagian yang bergerak, sehingga lebih tahan terhadap guncangan, lebih cepat, dan lebih hemat daya dibandingkan HDD. SSD menggunakan memori flash NAND untuk menyimpan data secara persisten.",
+        "examples": [
+            "SSD SATA untuk upgrade laptop",
+            "NVMe SSD untuk performa tinggi"
+        ],
+        "relatedTerms": ["HDD", "NVMe", "Flash Memory"]
+    },
+    {
+        "id": 6,
+        "term": "DNS",
+        "fullName": "Domain Name System",
+        "category": "jaringan",
+        "description": "Sistem yang menerjemahkan nama domain menjadi alamat IP.",
+        "explanation": "DNS berfungsi seperti buku telepon internet yang mengubah nama domain yang mudah diingat (seperti google.com) menjadi alamat IP numerik yang digunakan komputer untuk berkomunikasi.",
+        "examples": [
+            "Mengakses google.com tanpa harus menghafal alamat IP-nya",
+            "DNS server 8.8.8.8 milik Google"
+        ],
+        "relatedTerms": ["IP Address", "Domain", "Server"]
+    },
+    {
+        "id": 7,
+        "term": "RAM",
+        "fullName": "Random Access Memory",
+        "category": "hardware",
+        "description": "Memori volatile yang digunakan untuk menyimpan data sementara yang sedang diproses oleh CPU.",
+        "explanation": "RAM adalah memori jangka pendek komputer yang menyimpan data yang sedang aktif digunakan. Semakin banyak RAM, semakin banyak aplikasi yang dapat berjalan secara bersamaan tanpa memperlambat sistem.",
+        "examples": [
+            "8GB DDR4 RAM untuk laptop gaming",
+            "32GB RAM untuk workstation video editing"
+        ],
+        "relatedTerms": ["CPU", "Storage", "Cache"]
+    },
+    {
+        "id": 8,
+        "term": "VPN",
+        "fullName": "Virtual Private Network",
+        "category": "keamanan",
+        "description": "Teknologi yang membuat koneksi aman melalui jaringan publik seperti internet.",
+        "explanation": "VPN mengenkripsi semua data yang dikirim antara perangkat Anda dan server VPN, melindungi privasi dan keamanan data dari penyadapan.",
+        "examples": [
+            "Mengakses jaringan kantor dari rumah",
+            "Mengamankan koneksi di Wi-Fi publik"
+        ],
+        "relatedTerms": ["Encryption", "Tunnel", "Proxy"]
+    }
+]

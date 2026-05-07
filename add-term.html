@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Tambah Istilah</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Tambah Istilah TKJ</h2>
+    
+    <input type="text" id="term" placeholder="Nama Istilah">
+    <textarea id="definition" placeholder="Definisi"></textarea>
+    <textarea id="example" placeholder="Contoh Penggunaan"></textarea>
+    
+    <select id="category">
+        <option value="jaringan">Jaringan</option>
+        <option value="hardware">Hardware</option>
+        <option value="software">Software</option>
+        <option value="keamanan">Keamanan</option>
+        <option value="umum">Umum</option>
+    </select>
+    
+    <button onclick="saveTerm()">Simpan</button>
+    <a href="index.html" style="display:block; text-align:center; margin-top:10px;">Kembali</a>
+</div>
+
+<script>
+const API_URL = '/networds/api/';
+
+async function saveTerm() {
+    let term = document.getElementById("term").value;
+    let definition = document.getElementById("definition").value;
+    let example = document.getElementById("example").value;
+    let category = document.getElementById("category").value;
+    
+    if(!term || !definition) {
+        alert("Istilah dan definisi harus diisi!");
+        return;
+    }
+    
+    const formData = new URLSearchParams();
+    formData.append('title', term);
+    formData.append('definition', definition);
+    formData.append('example_usage', example);
+    formData.append('category', category);
+    
+    try {
+        const response = await fetch(`${API_URL}add-term.php`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/x-www-form-urlencoded',
+            },
+            body: formData
+        });
+        
+        const result = await response.json();
+        
+        if(result.status === "success") {
+            alert("Istilah berhasil ditambahkan!");
+            window.location.href = "index.html";
+        } else {
+            alert("Gagal: " + (result.message || "Terjadi kesalahan"));
+        }
+    } catch(error) {
+        console.error('Error:', error);
+        alert("Terjadi kesalahan: " + error.message);
+    }
+}
+</script>
+</body>
+</html>

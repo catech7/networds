@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetWords - Kamus Istilah TKJ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo-container">
+                <img src="assets/logo.png" alt="NetWords Logo" class="logo">
+                <div class="logo-text">
+                    <h1>NetWords</h1>
+                    <p>Kamus Istilah Teknik Komputer dan Jaringan</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="index.html" class="active">Beranda</a></li>
+                <li><a href="quiz.html">Kuis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="search-section">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Cari istilah TKJ...">
+                <button id="searchBtn">Cari</button>
+            </div>
+            <div class="filter-section">
+                <select id="categoryFilter">
+                    <option value="all">Semua Kategori</option>
+                    <option value="jaringan">Jaringan</option>
+                    <option value="hardware">Hardware</option>
+                    <option value="software">Software</option>
+                    <option value="keamanan">Keamanan</option>
+                </select>
+                <button id="bookmarkBtn">Lihat Bookmark</button>
+            </div>
+        </section>
+<a href="add-term.html" class="add-btn">+ Tambah Istilah</a>
+        <section class="terms-section">
+            <div class="alphabet-nav">
+                <h3>Navigasi Alfabet:</h3>
+                <div id="alphabetList"></div>
+            </div>
+            
+            <div class="terms-list">
+                <h2 id="sectionTitle">Daftar Istilah TKJ</h2>
+                <div id="termsContainer"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 NetWords - Kamus Istilah TKJ</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

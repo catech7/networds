@@ -1,0 +1,40 @@
+{
+  "normal": [
+    {
+      "question": "Apa fungsi Router?",
+      "options": [
+        "Menghubungkan jaringan",
+        "Mencetak dokumen",
+        "Memutar musik",
+        "Menghapus data"
+      ],
+      "answer": "Menghubungkan jaringan"
+    }
+  ],
+
+  "medium": [
+    {
+      "question": "Apa kepanjangan DHCP?",
+      "options": [
+        "Dynamic Host Configuration Protocol",
+        "Data Hyper Control Protocol",
+        "Dynamic Hyper Connection Process",
+        "Digital Host Communication Process"
+      ],
+      "answer": "Dynamic Host Configuration Protocol"
+    }
+  ],
+
+  "hard": [
+    {
+      "question": "Port default HTTPS adalah?",
+      "options": [
+        "80",
+        "21",
+        "443",
+        "25"
+      ],
+      "answer": "443"
+    }
+  ]
+}
